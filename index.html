@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16130f">
+  <meta name="description" content="A synthesized brass drone to practise along with.">
+  <title>Brass Drone</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Brass Drone</h1>
+    <button id="play" class="play" aria-pressed="false">Play</button>
+    <p id="info" class="info" aria-live="polite"></p>
+    <label class="volume">
+      <span>Volume</span>
+      <input id="volume" type="range" min="0" max="1" step="0.01" aria-label="Volume">
+    </label>
+    <canvas id="spectrum" class="spectrum" aria-label="Live spectrum of the drone; lines mark the harmonics"></canvas>
+  </header>
+  <main id="controls" class="controls"></main>
+  <noscript>This app needs JavaScript to make sound.</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
